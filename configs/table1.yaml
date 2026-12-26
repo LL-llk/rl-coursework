@@ -1,0 +1,36 @@
+name_format: "ppo_{env}_{variant}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2]
+variants:
+  none: {objective: none}
+  clip0.1: {objective: clip, clip_coef: 0.1}
+  clip0.3: {objective: clip, clip_coef: 0.3}
+  kladapt0.003: {objective: kl_adaptive, kl_dtarg: 0.003, kl_beta: 1.0}
+  kladapt0.01: {objective: kl_adaptive, kl_dtarg: 0.01, kl_beta: 1.0}
+  kladapt0.03: {objective: kl_adaptive, kl_dtarg: 0.03, kl_beta: 1.0}
+  klfixed0.3: {objective: kl_fixed, kl_beta: 0.3}
+  klfixed1: {objective: kl_fixed, kl_beta: 1.0}
+  klfixed3: {objective: kl_fixed, kl_beta: 3.0}
+  klfixed10: {objective: kl_fixed, kl_beta: 10.0}
+args:
+  total_timesteps: 1000000
+  learning_rate: 0.0003
+  num_envs: 1
+  num_steps: 2048
+  anneal_lr: true
+  gamma: 0.99
+  gae_lambda: 0.95
+  num_minibatches: 32
+  update_epochs: 10
+  norm_adv: true
+  clip_coef: 0.2
+  clip_vloss: true
+  vclip_coef: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  cuda: false
+  save_model: true
+  eval_every: 20000
+  eval_episodes: 10
+  eval_seed: 100000

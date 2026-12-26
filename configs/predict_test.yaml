@@ -1,0 +1,21 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2, objective: clip, eval_episodes: 20}
+variants:
+  k0_Z: {delay: 0}
+  k4_P: {delay: 4}
+  k4_H: {delay: 4, learning_rate: 0.0001, act_history: 4, history_init: zero}
+  k4_M: {delay: 4, pi_input: pred, vf_input: now}
+  k4_Mpred: {delay: 4, pi_input: pred}
+  k4_Mcritic: {delay: 4, vf_input: now}
+  k1_P: {delay: 1}
+  k1_H: {delay: 1, learning_rate: 0.0001, act_history: 1, history_init: zero}
+  k1_M: {delay: 1, pi_input: pred, vf_input: now}
+  k2_P: {delay: 2}
+  k2_H: {delay: 2, learning_rate: 0.0001, act_history: 2, history_init: zero}
+  k2_M: {delay: 2, pi_input: pred, vf_input: now}
+  k8_P: {delay: 8}
+  k8_H: {delay: 8, learning_rate: 0.0001, act_history: 8, history_init: zero}
+  k8_M: {delay: 8, pi_input: pred, vf_input: now}

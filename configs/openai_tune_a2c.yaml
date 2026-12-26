@@ -1,0 +1,56 @@
+script: src/openai_a2c_cem.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [100, 101]
+args: {algo: a2c, total_timesteps: 1000000, num_envs: 8}
+variants:
+  a2c_n5_lr0.0001_lam1.0: {num_steps: 5, learning_rate: 0.0001, gae_lambda: 1.0}
+  a2c_n5_lr0.0001_lam0.95: {num_steps: 5, learning_rate: 0.0001, gae_lambda: 0.95}
+  a2c_n5_lr0.0003_lam1.0: {num_steps: 5, learning_rate: 0.0003, gae_lambda: 1.0}
+  a2c_n5_lr0.0003_lam0.95: {num_steps: 5, learning_rate: 0.0003, gae_lambda: 0.95}
+  a2c_n5_lr0.0007_lam1.0: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 1.0}
+  a2c_n5_lr0.0007_lam0.95: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 0.95}
+  a2c_n5_lr0.002_lam1.0: {num_steps: 5, learning_rate: 0.002, gae_lambda: 1.0}
+  a2c_n5_lr0.002_lam0.95: {num_steps: 5, learning_rate: 0.002, gae_lambda: 0.95}
+  a2c_n20_lr0.0001_lam1.0: {num_steps: 20, learning_rate: 0.0001, gae_lambda: 1.0}
+  a2c_n20_lr0.0001_lam0.95: {num_steps: 20, learning_rate: 0.0001, gae_lambda: 0.95}
+  a2c_n20_lr0.0003_lam1.0: {num_steps: 20, learning_rate: 0.0003, gae_lambda: 1.0}
+  a2c_n20_lr0.0003_lam0.95: {num_steps: 20, learning_rate: 0.0003, gae_lambda: 0.95}
+  a2c_n20_lr0.0007_lam1.0: {num_steps: 20, learning_rate: 0.0007, gae_lambda: 1.0}
+  a2c_n20_lr0.0007_lam0.95: {num_steps: 20, learning_rate: 0.0007, gae_lambda: 0.95}
+  a2c_n20_lr0.002_lam1.0: {num_steps: 20, learning_rate: 0.002, gae_lambda: 1.0}
+  a2c_n20_lr0.002_lam0.95: {num_steps: 20, learning_rate: 0.002, gae_lambda: 0.95}
+  a2c_n20_lr0.004_lam1.0: {num_steps: 20, learning_rate: 0.004, gae_lambda: 1.0}
+  a2c_n20_lr0.004_lam0.95: {num_steps: 20, learning_rate: 0.004, gae_lambda: 0.95}
+  a2c_n20_lr0.007_lam1.0: {num_steps: 20, learning_rate: 0.007, gae_lambda: 1.0}
+  a2c_n20_lr0.007_lam0.95: {num_steps: 20, learning_rate: 0.007, gae_lambda: 0.95}
+  a2c_n50_lr0.002_lam1.0: {num_steps: 50, learning_rate: 0.002, gae_lambda: 1.0}
+  a2c_n50_lr0.002_lam0.95: {num_steps: 50, learning_rate: 0.002, gae_lambda: 0.95}
+  a2c_n50_lr0.004_lam1.0: {num_steps: 50, learning_rate: 0.004, gae_lambda: 1.0}
+  a2c_n50_lr0.004_lam0.95: {num_steps: 50, learning_rate: 0.004, gae_lambda: 0.95}
+  a2c_n50_lr0.007_lam1.0: {num_steps: 50, learning_rate: 0.007, gae_lambda: 1.0}
+  a2c_n50_lr0.007_lam0.95: {num_steps: 50, learning_rate: 0.007, gae_lambda: 0.95}
+  a2c_n5_lr0.0007_lam1.0_anneal: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n5_lr0.0007_lam1.0_advnorm_anneal: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n5_lr0.0007_lam0.95_anneal: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n5_lr0.0007_lam0.95_advnorm_anneal: {num_steps: 5, learning_rate: 0.0007, gae_lambda: 0.95, anneal: true, adv_norm: true}
+  a2c_n5_lr0.002_lam1.0_anneal: {num_steps: 5, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n5_lr0.002_lam1.0_advnorm_anneal: {num_steps: 5, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n5_lr0.002_lam0.95_anneal: {num_steps: 5, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n5_lr0.002_lam0.95_advnorm_anneal: {num_steps: 5, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: true}
+  a2c_n20_lr0.002_lam1.0_anneal: {num_steps: 20, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n20_lr0.002_lam1.0_advnorm_anneal: {num_steps: 20, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n20_lr0.002_lam0.95_anneal: {num_steps: 20, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n20_lr0.002_lam0.95_advnorm_anneal: {num_steps: 20, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: true}
+  a2c_n20_lr0.004_lam1.0_anneal: {num_steps: 20, learning_rate: 0.004, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n20_lr0.004_lam1.0_advnorm_anneal: {num_steps: 20, learning_rate: 0.004, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n20_lr0.004_lam0.95_anneal: {num_steps: 20, learning_rate: 0.004, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n20_lr0.004_lam0.95_advnorm_anneal: {num_steps: 20, learning_rate: 0.004, gae_lambda: 0.95, anneal: true, adv_norm: true}
+  a2c_n50_lr0.002_lam1.0_anneal: {num_steps: 50, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n50_lr0.002_lam1.0_advnorm_anneal: {num_steps: 50, learning_rate: 0.002, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n50_lr0.002_lam0.95_anneal: {num_steps: 50, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n50_lr0.002_lam0.95_advnorm_anneal: {num_steps: 50, learning_rate: 0.002, gae_lambda: 0.95, anneal: true, adv_norm: true}
+  a2c_n50_lr0.004_lam1.0_anneal: {num_steps: 50, learning_rate: 0.004, gae_lambda: 1.0, anneal: true, adv_norm: false}
+  a2c_n50_lr0.004_lam1.0_advnorm_anneal: {num_steps: 50, learning_rate: 0.004, gae_lambda: 1.0, anneal: true, adv_norm: true}
+  a2c_n50_lr0.004_lam0.95_anneal: {num_steps: 50, learning_rate: 0.004, gae_lambda: 0.95, anneal: true, adv_norm: false}
+  a2c_n50_lr0.004_lam0.95_advnorm_anneal: {num_steps: 50, learning_rate: 0.004, gae_lambda: 0.95, anneal: true, adv_norm: true}

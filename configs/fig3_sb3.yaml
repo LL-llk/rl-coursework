@@ -1,0 +1,10 @@
+script: src/sb3_baselines.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2]
+args:
+  total_timesteps: 1000000
+  gamma: 0.99
+variants:
+  a2c: {algo: a2c, n_envs: 1, n_steps: 5, learning_rate: 0.0007, gae_lambda: 1.0}
+  trpo: {algo: trpo, n_envs: 2, n_steps: 1024, learning_rate: 0.001, gae_lambda: 0.95, batch_size: 128, cg_max_steps: 25, cg_damping: 0.1, n_critic_updates: 20, target_kl: 0.01, sub_sampling_factor: 1}

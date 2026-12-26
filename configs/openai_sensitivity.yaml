@@ -1,0 +1,14 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2, 3, 4, 5]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, update_epochs: 10, clip_coef: 0.2}
+variants:
+  none_eps8: {objective: none, adam_eps: 0.00000001, vf_clip: false, anneal: false}
+  none_vfclip: {objective: none, adam_eps: 0.00001, vf_clip: true, anneal: false}
+  none_july: {objective: none, adam_eps: 0.00000001, vf_clip: true, anneal: false}
+  none_anneal: {objective: none, adam_eps: 0.00001, vf_clip: false, anneal: true}
+  clip_0.2_eps8: {objective: clip, adam_eps: 0.00000001, vf_clip: false, anneal: false}
+  clip_0.2_vfclip: {objective: clip, adam_eps: 0.00001, vf_clip: true, anneal: false}
+  clip_0.2_july: {objective: clip, adam_eps: 0.00000001, vf_clip: true, anneal: false}
+  clip_0.2_anneal: {objective: clip, adam_eps: 0.00001, vf_clip: false, anneal: true}

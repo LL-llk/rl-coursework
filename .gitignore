@@ -1,0 +1,8 @@
+results/raw/*
+!results/raw/README.md
+*.pt
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*.tar.gz

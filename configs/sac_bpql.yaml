@@ -1,0 +1,8 @@
+script: src/sac_delay.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+args: {total_timesteps: 1000000, hidden: 256, gamma: 0.99, learning_rate: 0.0003, batch_size: 256, tau: 0.005, learning_starts: 5000, eval_episodes: 20}
+variants:
+  SAC_k0: {delay: 0}
+  BPQL_k4: {delay: 4}

@@ -1,0 +1,8 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2, 3, 4, 5]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2}
+variants:
+  none_noobsnorm: {objective: none, obs_norm: false}
+  clip_0.2_noobsnorm: {objective: clip, obs_norm: false}

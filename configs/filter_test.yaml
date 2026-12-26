@@ -1,0 +1,46 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2, objective: clip, eval_episodes: 20}
+variants:
+  k0_n0_Z: {delay: 0}
+  k4_n0_P: {delay: 4}
+  k4_n0_H: {delay: 4, learning_rate: 0.0001, act_history: 4, history_init: zero}
+  k4_n0_M: {delay: 4, pi_input: pred, vf_input: now}
+  k4_n0_Mema: {delay: 4, pi_input: pred, vf_input: now, model_ema: 0.995}
+  k4_n0_F: {delay: 4, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k4_n0_Direct: {delay: 4, pi_input: direct, vf_input: now}
+  k4_n0_Aug: {delay: 4, act_history: 4, history_init: zero, learning_rate: 0.0001, vf_input: now}
+  k4_n0_H30: {delay: 4, learning_rate: 0.0001, act_history: 4, history_init: zero, update_epochs: 30}
+  k4_n0_Mema50: {delay: 4, pi_input: pred, vf_input: now, model_ema: 0.995, model_steps: 50}
+  k0_n10_Z: {obs_noise: 0.1, delay: 0}
+  k0_n10_ZF: {obs_noise: 0.1, delay: 0, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k4_n10_P: {obs_noise: 0.1, delay: 4}
+  k4_n10_H: {obs_noise: 0.1, delay: 4, learning_rate: 0.0001, act_history: 4, history_init: zero}
+  k4_n10_M: {obs_noise: 0.1, delay: 4, pi_input: pred, vf_input: now}
+  k4_n10_Mema: {obs_noise: 0.1, delay: 4, pi_input: pred, vf_input: now, model_ema: 0.995}
+  k4_n10_F: {obs_noise: 0.1, delay: 4, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k4_n10_Direct: {obs_noise: 0.1, delay: 4, pi_input: direct, vf_input: now}
+  k4_n10_Aug: {obs_noise: 0.1, delay: 4, act_history: 4, history_init: zero, learning_rate: 0.0001, vf_input: now}
+  k0_n20_Z: {obs_noise: 0.2, delay: 0}
+  k0_n20_ZF: {obs_noise: 0.2, delay: 0, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k4_n20_P: {obs_noise: 0.2, delay: 4}
+  k4_n20_H: {obs_noise: 0.2, delay: 4, learning_rate: 0.0001, act_history: 4, history_init: zero}
+  k4_n20_M: {obs_noise: 0.2, delay: 4, pi_input: pred, vf_input: now}
+  k4_n20_Mema: {obs_noise: 0.2, delay: 4, pi_input: pred, vf_input: now, model_ema: 0.995}
+  k4_n20_F: {obs_noise: 0.2, delay: 4, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k4_n20_Direct: {obs_noise: 0.2, delay: 4, pi_input: direct, vf_input: now}
+  k4_n20_Aug: {obs_noise: 0.2, delay: 4, act_history: 4, history_init: zero, learning_rate: 0.0001, vf_input: now}
+  k1_n0_P: {delay: 1}
+  k1_n0_H: {delay: 1, learning_rate: 0.0001, act_history: 1, history_init: zero}
+  k1_n0_M: {delay: 1, pi_input: pred, vf_input: now}
+  k1_n0_F: {delay: 1, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k2_n0_P: {delay: 2}
+  k2_n0_H: {delay: 2, learning_rate: 0.0001, act_history: 2, history_init: zero}
+  k2_n0_M: {delay: 2, pi_input: pred, vf_input: now}
+  k2_n0_F: {delay: 2, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  k8_n0_P: {delay: 8}
+  k8_n0_H: {delay: 8, learning_rate: 0.0001, act_history: 8, history_init: zero}
+  k8_n0_M: {delay: 8, pi_input: pred, vf_input: now}
+  k8_n0_F: {delay: 8, pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}

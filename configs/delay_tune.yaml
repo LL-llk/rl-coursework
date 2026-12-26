@@ -1,0 +1,34 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [100, 101, 102]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2, objective: clip, eval_episodes: 20}
+variants:
+  base_z: {delay: 0}
+  base_p: {delay: 4}
+  base_h: {delay: 4, act_history: 4}
+  base_h0: {delay: 4, act_history: 4, history_init: zero}
+  anneal_z: {anneal: true, delay: 0}
+  anneal_p: {anneal: true, delay: 4}
+  anneal_h: {anneal: true, delay: 4, act_history: 4}
+  anneal_h0: {anneal: true, delay: 4, act_history: 4, history_init: zero}
+  lr1_z: {learning_rate: 0.0001, delay: 0}
+  lr1_p: {learning_rate: 0.0001, delay: 4}
+  lr1_h: {learning_rate: 0.0001, delay: 4, act_history: 4}
+  lr1_h0: {learning_rate: 0.0001, delay: 4, act_history: 4, history_init: zero}
+  wide_z: {hidden: 256, delay: 0}
+  wide_p: {hidden: 256, delay: 4}
+  wide_h: {hidden: 256, delay: 4, act_history: 4}
+  wide_h0: {hidden: 256, delay: 4, act_history: 4, history_init: zero}
+  wideanneal_z: {hidden: 256, anneal: true, delay: 0}
+  wideanneal_p: {hidden: 256, anneal: true, delay: 4}
+  wideanneal_h: {hidden: 256, anneal: true, delay: 4, act_history: 4}
+  wideanneal_h0: {hidden: 256, anneal: true, delay: 4, act_history: 4, history_init: zero}
+  base3_z: {total_timesteps: 3000000, delay: 0}
+  base3_p: {total_timesteps: 3000000, delay: 4}
+  base3_h: {total_timesteps: 3000000, delay: 4, act_history: 4}
+  base3_h0: {total_timesteps: 3000000, delay: 4, act_history: 4, history_init: zero}
+  anneal3_z: {total_timesteps: 3000000, anneal: true, delay: 0}
+  anneal3_p: {total_timesteps: 3000000, anneal: true, delay: 4}
+  anneal3_h: {total_timesteps: 3000000, anneal: true, delay: 4, act_history: 4}
+  anneal3_h0: {total_timesteps: 3000000, anneal: true, delay: 4, act_history: 4, history_init: zero}

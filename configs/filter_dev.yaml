@@ -1,0 +1,30 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [100, 101, 102]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2, objective: clip, eval_episodes: 20, delay: 4}
+variants:
+  n0_M: {pi_input: pred, vf_input: now}
+  n0_Mema: {pi_input: pred, vf_input: now, model_ema: 0.995}
+  n0_Mema50: {pi_input: pred, vf_input: now, model_ema: 0.995, model_steps: 50}
+  n0_Fdiag: {pi_input: pred, vf_input: filt, model_window: 8, model_gain: diag, model_ema: 0.995, model_steps: 100}
+  n0_Ffull: {pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100}
+  n0_Ffull50: {pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 50}
+  n0_Ffullnow: {pi_input: pred, vf_input: now, model_window: 8, model_ema: 0.995, model_steps: 100}
+  n0_Direct: {pi_input: direct, vf_input: now}
+  n0_Aug: {act_history: 4, vf_input: now}
+  n0_Aug1: {act_history: 4, history_init: zero, learning_rate: 0.0001, vf_input: now}
+  n0_H: {act_history: 4, history_init: zero, learning_rate: 0.0001}
+  n0_H30: {act_history: 4, history_init: zero, learning_rate: 0.0001, update_epochs: 30}
+  n10_M: {pi_input: pred, vf_input: now, obs_noise: 0.1}
+  n10_Mema: {pi_input: pred, vf_input: now, model_ema: 0.995, obs_noise: 0.1}
+  n10_Mema50: {pi_input: pred, vf_input: now, model_ema: 0.995, model_steps: 50, obs_noise: 0.1}
+  n10_Fdiag: {pi_input: pred, vf_input: filt, model_window: 8, model_gain: diag, model_ema: 0.995, model_steps: 100, obs_noise: 0.1}
+  n10_Ffull: {pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 100, obs_noise: 0.1}
+  n10_Ffull50: {pi_input: pred, vf_input: filt, model_window: 8, model_ema: 0.995, model_steps: 50, obs_noise: 0.1}
+  n10_Ffullnow: {pi_input: pred, vf_input: now, model_window: 8, model_ema: 0.995, model_steps: 100, obs_noise: 0.1}
+  n10_Direct: {pi_input: direct, vf_input: now, obs_noise: 0.1}
+  n10_Aug: {act_history: 4, vf_input: now, obs_noise: 0.1}
+  n10_Aug1: {act_history: 4, history_init: zero, learning_rate: 0.0001, vf_input: now, obs_noise: 0.1}
+  n10_H: {act_history: 4, history_init: zero, learning_rate: 0.0001, obs_noise: 0.1}
+  n10_H30: {act_history: 4, history_init: zero, learning_rate: 0.0001, update_epochs: 30, obs_noise: 0.1}

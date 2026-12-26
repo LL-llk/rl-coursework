@@ -1,0 +1,9 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2]
+args: {total_timesteps: 1000000, gamma: 0.99, minibatch_size: 64}
+variants:
+  trpo: {algo: trpo, num_steps: 1024, hidden: 32, gae_lambda: 0.98, max_kl: 0.01, cg_iters: 10, cg_damping: 0.1, vf_iters: 5, vf_learning_rate: 0.001, trpo_train_logstd: true}
+  trpo_fixedstd: {algo: trpo, num_steps: 1024, hidden: 32, gae_lambda: 0.98, max_kl: 0.01, cg_iters: 10, cg_damping: 0.1, vf_iters: 5, vf_learning_rate: 0.001, trpo_train_logstd: false}
+  vpg: {algo: vpg, num_steps: 2048, hidden: 64, gae_lambda: 0.95, learning_rate: 0.001, desired_kl: 0.002, vf_iters: 10, vf_learning_rate: 0.001}

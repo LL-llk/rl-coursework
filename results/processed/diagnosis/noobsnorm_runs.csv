@@ -1,0 +1,169 @@
+objective,change,env,seed,last100,score
+none,main setup,HalfCheetah-v4,0,-215.02994962907798,0.16070624747464532
+none,main setup,HalfCheetah-v4,1,741.133423826856,0.5165645425203175
+none,main setup,HalfCheetah-v4,2,-198.00658106253155,0.16704188747320514
+none,main setup,HalfCheetah-v4,3,660.3813864644794,0.4865108057479331
+none,main setup,HalfCheetah-v4,4,614.6198347324433,0.46947958678464247
+none,main setup,HalfCheetah-v4,5,245.4952057500009,0.3321013261488181
+none,main setup,Hopper-v4,0,68.20338314097084,0.026788501662756935
+none,main setup,Hopper-v4,1,234.73566478709554,0.11040143153343406
+none,main setup,Hopper-v4,2,808.1811582722486,0.39831832883095986
+none,main setup,Hopper-v4,3,372.54330254731553,0.1795922228790655
+none,main setup,Hopper-v4,4,439.41669124447225,0.21316817526547188
+none,main setup,Hopper-v4,5,328.61589736968125,0.1575370452749831
+none,main setup,InvertedDoublePendulum-v4,0,216.1365709712952,0.021126780741955887
+none,main setup,InvertedDoublePendulum-v4,1,35.613460653041486,-0.00208906860611996
+none,main setup,InvertedDoublePendulum-v4,2,87.61188158782899,0.004598094630939524
+none,main setup,InvertedDoublePendulum-v4,3,144.99147866197754,0.011977294329960158
+none,main setup,InvertedDoublePendulum-v4,4,35.03569554106065,-0.0021633710473679215
+none,main setup,InvertedDoublePendulum-v4,5,32.994984854125576,-0.0024258129684458923
+none,main setup,InvertedPendulum-v4,0,19.6,0.011221197645085647
+none,main setup,InvertedPendulum-v4,1,7.02,-0.0016703700604100101
+none,main setup,InvertedPendulum-v4,2,4.97,-0.003771142222275359
+none,main setup,InvertedPendulum-v4,3,3.0,-0.005789933031482548
+none,main setup,InvertedPendulum-v4,4,294.46,0.29288863004035876
+none,main setup,InvertedPendulum-v4,5,37.98,0.030056413418297897
+none,main setup,Reacher-v4,0,-174.30680521626775,-0.6243463565672508
+none,main setup,Reacher-v4,1,-48.315159577904204,0.5882353880346091
+none,main setup,Reacher-v4,2,-1063.0479077432892,-9.177859814871132
+none,main setup,Reacher-v4,3,-27.413213581675468,0.7894020448654128
+none,main setup,Reacher-v4,4,-158.82306107002626,-0.4753261148306717
+none,main setup,Reacher-v4,5,-77.08537976977752,0.3113420780370866
+none,main setup,Swimmer-v4,0,-3.6530387354616405,-0.037747795272956935
+none,main setup,Swimmer-v4,1,22.73850514393895,0.2022043955350943
+none,main setup,Swimmer-v4,2,24.383394740629736,0.2171597488166959
+none,main setup,Swimmer-v4,3,-6.782016098941953,-0.06619648993010911
+none,main setup,Swimmer-v4,4,302.11140495617667,2.7422656995904595
+none,main setup,Swimmer-v4,5,42.474717216386324,0.3816462404940947
+none,main setup,Walker2d-v4,0,502.498474641477,0.18350125254959224
+none,main setup,Walker2d-v4,1,367.06606938686434,0.13400239896979096
+none,main setup,Walker2d-v4,2,479.4501733126927,0.17507738611532334
+none,main setup,Walker2d-v4,3,470.041069049096,0.17163847595652296
+none,main setup,Walker2d-v4,4,520.8085743538481,0.19019336543786536
+none,main setup,Walker2d-v4,5,395.53130517774406,0.14440608733284088
+none,no observation normalisation,HalfCheetah-v4,0,-1514.9657805921638,-0.3230949117386782
+none,no observation normalisation,HalfCheetah-v4,1,-1037.7682635245444,-0.1454948283868793
+none,no observation normalisation,HalfCheetah-v4,2,-547.1926702388024,0.03708421517834546
+none,no observation normalisation,HalfCheetah-v4,3,-2846.7248449150143,-0.8187398226377782
+none,no observation normalisation,HalfCheetah-v4,4,-781.578750426212,-0.050147980901766934
+none,no observation normalisation,HalfCheetah-v4,5,30.543335715100625,0.25210202047469865
+none,no observation normalisation,Hopper-v4,0,92.41098770399758,0.038942714183345065
+none,no observation normalisation,Hopper-v4,1,304.3696191587471,0.14536341539592032
+none,no observation normalisation,Hopper-v4,2,45.61374618183503,0.015446642221463254
+none,no observation normalisation,Hopper-v4,3,37.7342016047153,0.011490461464031605
+none,no observation normalisation,Hopper-v4,4,93.86169831433556,0.03967109046766567
+none,no observation normalisation,Hopper-v4,5,5.756640127727202,-0.004564909775595503
+none,no observation normalisation,InvertedDoublePendulum-v4,0,110.3313904455041,0.007519896133097258
+none,no observation normalisation,InvertedDoublePendulum-v4,1,170.1135476059777,0.01520807274324849
+none,no observation normalisation,InvertedDoublePendulum-v4,2,55.846154037612834,0.00051292047269619
+none,no observation normalisation,InvertedDoublePendulum-v4,3,83.85295475566838,0.004114684618271153
+none,no observation normalisation,InvertedDoublePendulum-v4,4,162.26479313048193,0.014198697815285481
+none,no observation normalisation,InvertedDoublePendulum-v4,5,55.69970841221026,0.0004940870968971744
+none,no observation normalisation,InvertedPendulum-v4,0,3.0,-0.005789933031482548
+none,no observation normalisation,InvertedPendulum-v4,1,761.64,0.7716392342258485
+none,no observation normalisation,InvertedPendulum-v4,2,110.82,0.10470043501355254
+none,no observation normalisation,InvertedPendulum-v4,3,3.0,-0.005789933031482548
+none,no observation normalisation,InvertedPendulum-v4,4,117.46,0.11150488728417982
+none,no observation normalisation,InvertedPendulum-v4,5,491.88,0.49519811306253303
+none,no observation normalisation,Reacher-v4,0,-36.24277890722386,0.7044236348106633
+none,no observation normalisation,Reacher-v4,1,-20.02327806044368,0.8605250218011308
+none,no observation normalisation,Reacher-v4,2,-21.022371108048034,0.8509094478117171
+none,no observation normalisation,Reacher-v4,3,-1888.8825544564208,-17.12594249599101
+none,no observation normalisation,Reacher-v4,4,-11.980345915591839,0.9379326359528837
+none,no observation normalisation,Reacher-v4,5,-16.996413428977608,0.8896564834698815
+none,no observation normalisation,Swimmer-v4,0,12.027062732030172,0.10481584997683561
+none,no observation normalisation,Swimmer-v4,1,26.51834810162862,0.2365707669286204
+none,no observation normalisation,Swimmer-v4,2,18.599939008600032,0.16457650928802653
+none,no observation normalisation,Swimmer-v4,3,86.38988384811832,0.780923391203326
+none,no observation normalisation,Swimmer-v4,4,19.195624491146884,0.16999248787657867
+none,no observation normalisation,Swimmer-v4,5,46.24744076631073,0.4159478821583432
+none,no observation normalisation,Walker2d-v4,0,362.0652298432992,0.13217465453981025
+none,no observation normalisation,Walker2d-v4,1,341.84796251238646,0.1247854956932611
+none,no observation normalisation,Walker2d-v4,2,356.91507169002784,0.13029233602185777
+none,no observation normalisation,Walker2d-v4,3,339.6374328070072,0.12397757467897606
+none,no observation normalisation,Walker2d-v4,4,271.4060270241816,0.09903984756677843
+none,no observation normalisation,Walker2d-v4,5,242.00480520329882,0.08829406799324785
+clip_0.2,main setup,HalfCheetah-v4,0,1563.8862435465694,0.8227710170595453
+clip_0.2,main setup,HalfCheetah-v4,1,1410.5684659751382,0.765710263174398
+clip_0.2,main setup,HalfCheetah-v4,2,1434.8812075668427,0.7747588117916064
+clip_0.2,main setup,HalfCheetah-v4,3,1280.8757090455558,0.7174421066626898
+clip_0.2,main setup,HalfCheetah-v4,4,3567.5951701144113,1.5684975970257327
+clip_0.2,main setup,HalfCheetah-v4,5,2982.7130609580786,1.350820204286027
+clip_0.2,main setup,Hopper-v4,0,2586.1769687301694,1.2910187562837012
+clip_0.2,main setup,Hopper-v4,1,1514.4783667671009,0.7529377358191266
+clip_0.2,main setup,Hopper-v4,2,2373.261213100278,1.1841174998553887
+clip_0.2,main setup,Hopper-v4,3,2233.188435449001,1.113789421606665
+clip_0.2,main setup,Hopper-v4,4,1366.1324688688037,0.6784558693907891
+clip_0.2,main setup,Hopper-v4,5,1966.0834722104844,0.9796807170443289
+clip_0.2,main setup,InvertedDoublePendulum-v4,0,6179.895995128942,0.7880853163849773
+clip_0.2,main setup,InvertedDoublePendulum-v4,1,8372.853929392742,1.070106720396805
+clip_0.2,main setup,InvertedDoublePendulum-v4,2,7753.168627442003,0.9904132086467444
+clip_0.2,main setup,InvertedDoublePendulum-v4,3,8208.489061410139,1.048968872691471
+clip_0.2,main setup,InvertedDoublePendulum-v4,4,7175.025821093383,0.9160621946951187
+clip_0.2,main setup,InvertedDoublePendulum-v4,5,7254.900653428349,0.9263343535944543
+clip_0.2,main setup,InvertedPendulum-v4,0,926.33,0.940408096341753
+clip_0.2,main setup,InvertedPendulum-v4,1,977.64,0.9929888864028804
+clip_0.2,main setup,InvertedPendulum-v4,2,942.4,0.9568761005569609
+clip_0.2,main setup,InvertedPendulum-v4,3,965.56,0.9806097021514981
+clip_0.2,main setup,InvertedPendulum-v4,4,945.07,0.959612228201927
+clip_0.2,main setup,InvertedPendulum-v4,5,955.8,0.9706079771272027
+clip_0.2,main setup,Reacher-v4,0,-6.080430162164964,0.9947152115041945
+clip_0.2,main setup,Reacher-v4,1,-6.122912672590716,0.994306346961263
+clip_0.2,main setup,Reacher-v4,2,-5.972195342267729,0.9957568961815609
+clip_0.2,main setup,Reacher-v4,3,-6.853864607804065,0.9872714442236228
+clip_0.2,main setup,Reacher-v4,4,-8.60066315241696,0.9704597261453113
+clip_0.2,main setup,Reacher-v4,5,-9.67299805129084,0.9601392504035607
+clip_0.2,main setup,Swimmer-v4,0,66.8703487570736,0.6034515756076257
+clip_0.2,main setup,Swimmer-v4,1,105.97775494788124,0.9590165184993928
+clip_0.2,main setup,Swimmer-v4,2,48.51791818427203,0.43659108640245936
+clip_0.2,main setup,Swimmer-v4,3,113.00377717378504,1.0228971854840774
+clip_0.2,main setup,Swimmer-v4,4,109.46771295394058,0.9907472529046533
+clip_0.2,main setup,Swimmer-v4,5,101.84740244809873,0.9214633107120342
+clip_0.2,main setup,Walker2d-v4,0,1024.847231620609,0.37441320298488606
+clip_0.2,main setup,Walker2d-v4,1,3023.972145063512,1.1050684046864956
+clip_0.2,main setup,Walker2d-v4,2,2840.87684522848,1.03814935809166
+clip_0.2,main setup,Walker2d-v4,3,2522.384879782016,0.9217445203104844
+clip_0.2,main setup,Walker2d-v4,4,3553.205170871856,1.298496469445688
+clip_0.2,main setup,Walker2d-v4,5,3453.698557847419,1.262128044480786
+clip_0.2,no observation normalisation,HalfCheetah-v4,0,951.853419258837,0.5949888582681874
+clip_0.2,no observation normalisation,HalfCheetah-v4,1,2873.300542857125,1.3100998073026828
+clip_0.2,no observation normalisation,HalfCheetah-v4,2,1095.1871542341228,0.6483338199837536
+clip_0.2,no observation normalisation,HalfCheetah-v4,3,789.5235909793283,0.5345740614559928
+clip_0.2,no observation normalisation,HalfCheetah-v4,4,1100.1977803232799,0.6501986402714771
+clip_0.2,no observation normalisation,HalfCheetah-v4,5,439.4617982173354,0.40429047583540717
+clip_0.2,no observation normalisation,Hopper-v4,0,1770.2149488600705,0.881338576139948
+clip_0.2,no observation normalisation,Hopper-v4,1,2077.7047656782383,1.0357238054506106
+clip_0.2,no observation normalisation,Hopper-v4,2,1884.6384706881865,0.9387886141241769
+clip_0.2,no observation normalisation,Hopper-v4,3,1435.7377145243881,0.7134034391118279
+clip_0.2,no observation normalisation,Hopper-v4,4,1645.0276268401703,0.8184842233785394
+clip_0.2,no observation normalisation,Hopper-v4,5,1526.871285957707,0.7591600025948801
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,0,8777.718010231853,1.122173536056238
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,1,8156.886796778204,1.0423326564219721
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,2,8228.652978948352,1.0515620169764819
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,3,7576.080804926182,0.9676391482970299
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,4,8243.20326549526,1.053433230362119
+clip_0.2,no observation normalisation,InvertedDoublePendulum-v4,5,7501.109769722011,0.9579976333923682
+clip_0.2,no observation normalisation,InvertedPendulum-v4,0,1000.0,1.0159026744708362
+clip_0.2,no observation normalisation,InvertedPendulum-v4,1,958.26,0.9731289037214411
+clip_0.2,no observation normalisation,InvertedPendulum-v4,2,994.11,1.009866797381379
+clip_0.2,no observation normalisation,InvertedPendulum-v4,3,953.78,0.9685379479725842
+clip_0.2,no observation normalisation,InvertedPendulum-v4,4,996.87,1.0126951540480855
+clip_0.2,no observation normalisation,InvertedPendulum-v4,5,948.97,0.9636088191440123
+clip_0.2,no observation normalisation,Reacher-v4,0,-6.12872124358648,0.9942504435153161
+clip_0.2,no observation normalisation,Reacher-v4,1,-7.642681693978038,0.9796796297530819
+clip_0.2,no observation normalisation,Reacher-v4,2,-7.263443938183112,0.9833295287381355
+clip_0.2,no observation normalisation,Reacher-v4,3,-6.5977970853692804,0.9897359155900901
+clip_0.2,no observation normalisation,Reacher-v4,4,-6.7069711503251,0.9886851913339011
+clip_0.2,no observation normalisation,Reacher-v4,5,-6.814041157552874,0.9876547171663403
+clip_0.2,no observation normalisation,Swimmer-v4,0,92.70399928827781,0.8383313943047961
+clip_0.2,no observation normalisation,Swimmer-v4,1,91.23124105069598,0.8249410611263648
+clip_0.2,no observation normalisation,Swimmer-v4,2,64.46144505094881,0.5815497981151221
+clip_0.2,no observation normalisation,Swimmer-v4,3,105.82941317992338,0.9576677936058253
+clip_0.2,no observation normalisation,Swimmer-v4,4,84.38383502149331,0.7626843744555296
+clip_0.2,no observation normalisation,Swimmer-v4,5,100.0746340275326,0.9053452818368006
+clip_0.2,no observation normalisation,Walker2d-v4,0,1208.2977993350892,0.44146209555501337
+clip_0.2,no observation normalisation,Walker2d-v4,1,1772.5126979895767,0.6476755981767554
+clip_0.2,no observation normalisation,Walker2d-v4,2,1525.692320959807,0.5574658313182301
+clip_0.2,no observation normalisation,Walker2d-v4,3,1095.2809710613976,0.4001558555583456
+clip_0.2,no observation normalisation,Walker2d-v4,4,1893.735577138453,0.691981047335924
+clip_0.2,no observation normalisation,Walker2d-v4,5,736.1165593066113,0.2688857463470192

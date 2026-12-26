@@ -1,0 +1,15 @@
+script: src/openai_style.py
+name_format: "{variant}_{env}_s{seed}"
+envs: [HalfCheetah-v4, Hopper-v4, InvertedDoublePendulum-v4, InvertedPendulum-v4, Reacher-v4, Swimmer-v4, Walker2d-v4]
+seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+args: {algo: ppo, total_timesteps: 1000000, num_steps: 2048, hidden: 64, gamma: 0.99, gae_lambda: 0.95, minibatch_size: 64, learning_rate: 0.0003, adam_eps: 0.00001, update_epochs: 10, anneal: false, clip_coef: 0.2, objective: clip, eval_episodes: 20}
+variants:
+  k0_plain: {delay: 0, act_history: 0}
+  k1_plain: {delay: 1, act_history: 0}
+  k1_act1: {delay: 1, act_history: 1}
+  k2_plain: {delay: 2, act_history: 0}
+  k2_act2: {delay: 2, act_history: 2}
+  k4_plain: {delay: 4, act_history: 0}
+  k4_act4: {delay: 4, act_history: 4}
+  k8_plain: {delay: 8, act_history: 0}
+  k8_act8: {delay: 8, act_history: 8}
